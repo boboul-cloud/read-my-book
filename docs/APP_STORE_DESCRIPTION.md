@@ -191,6 +191,34 @@ library,books,loan,lending,reading,collection,catalog,manager,book,novel
 
 ---
 
+## Quoi de Neuf (What's New) - Version 1.1
+
+### Français
+```
+📱 Compatibilité étendue !
+
+Version 1.1 :
+• Support iOS 15.0 et versions ultérieures
+• L'app est maintenant disponible pour plus d'appareils
+• Corrections et optimisations de l'interface
+
+Merci de vos retours !
+```
+
+### English
+```
+📱 Extended compatibility!
+
+Version 1.1:
+• Support for iOS 15.0 and later
+• App now available on more devices
+• Interface fixes and optimizations
+
+Thank you for your feedback!
+```
+
+---
+
 ## Quoi de Neuf (What's New) - Version 1.0
 
 ### Français
