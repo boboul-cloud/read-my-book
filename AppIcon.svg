@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4F46E5"/>
+      <stop offset="100%" style="stop-color:#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="bookGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FCD34D"/>
+      <stop offset="100%" style="stop-color:#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="pageGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FEFCE8"/>
+      <stop offset="100%" style="stop-color:#FEF3C7"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="url(#bgGradient)"/>
+  
+  <!-- Open Book Base -->
+  <g transform="translate(512, 520)">
+    <!-- Left book cover -->
+    <path d="M-280,-180 L-280,180 Q-40,140 -10,180 L-10,-180 Q-40,-140 -280,-180 Z" 
+          fill="url(#bookGradient)" 
+          stroke="#D97706" 
+          stroke-width="8"/>
+    
+    <!-- Right book cover -->
+    <path d="M280,-180 L280,180 Q40,140 10,180 L10,-180 Q40,-140 280,-180 Z" 
+          fill="url(#bookGradient)" 
+          stroke="#D97706" 
+          stroke-width="8"/>
+    
+    <!-- Left pages -->
+    <path d="M-260,-160 L-260,160 Q-40,125 -15,160 L-15,-160 Q-40,-125 -260,-160 Z" 
+          fill="url(#pageGradient)"/>
+    
+    <!-- Right pages -->
+    <path d="M260,-160 L260,160 Q40,125 15,160 L15,-160 Q40,-125 260,-160 Z" 
+          fill="url(#pageGradient)"/>
+    
+    <!-- Page lines left -->
+    <path d="M-240,-100 Q-60,-75 -25,-100" stroke="#D4A574" stroke-width="3" fill="none" opacity="0.6"/>
+    <path d="M-240,-50 Q-60,-25 -25,-50" stroke="#D4A574" stroke-width="3" fill="none" opacity="0.6"/>
+    <path d="M-240,0 Q-60,25 -25,0" stroke="#D4A574" stroke-width="3" fill="none" opacity="0.6"/>
+    <path d="M-240,50 Q-60,75 -25,50" stroke="#D4A574" stroke-width="3" fill="none" opacity="0.6"/>
+    <path d="M-240,100 Q-60,125 -25,100" stroke="#D4A574" stroke-width="3" fill="none" opacity="0.6"/>
+    
+    <!-- Page lines right -->
+    <path d="M240,-100 Q60,-75 25,-100" stroke="#D4A574" stroke-width="3" fill="none" opacity="0.6"/>
+    <path d="M240,-50 Q60,-25 25,-50" stroke="#D4A574" stroke-width="3" fill="none" opacity="0.6"/>
+    <path d="M240,0 Q60,25 25,0" stroke="#D4A574" stroke-width="3" fill="none" opacity="0.6"/>
+    <path d="M240,50 Q60,75 25,50" stroke="#D4A574" stroke-width="3" fill="none" opacity="0.6"/>
+    <path d="M240,100 Q60,125 25,100" stroke="#D4A574" stroke-width="3" fill="none" opacity="0.6"/>
+    
+    <!-- Center spine -->
+    <ellipse cx="0" cy="0" rx="15" ry="190" fill="#D97706"/>
+  </g>
+  
+  <!-- Exchange arrows -->
+  <g transform="translate(512, 200)">
+    <!-- Arrow right (lending) -->
+    <path d="M-80,0 L80,0 L80,-15 L120,20 L80,55 L80,40 L-80,40 Z" 
+          fill="#10B981" 
+          opacity="0.9"/>
+    
+    <!-- Arrow left (borrowing) -->
+    <path d="M80,70 L-80,70 L-80,55 L-120,90 L-80,125 L-80,110 L80,110 Z" 
+          fill="#F97316" 
+          opacity="0.9"/>
+  </g>
+  
+  <!-- Decorative circles -->
+  <circle cx="180" cy="180" r="40" fill="white" opacity="0.1"/>
+  <circle cx="844" cy="844" r="60" fill="white" opacity="0.1"/>
+  <circle cx="880" cy="200" r="30" fill="white" opacity="0.1"/>
+</svg>
