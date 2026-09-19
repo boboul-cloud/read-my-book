@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Xcode — état local, propre à chaque poste de travail
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
