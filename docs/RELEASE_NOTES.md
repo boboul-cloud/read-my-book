@@ -40,31 +40,47 @@ redémarrage suivant.
 
 ### Texte « Nouveautés » pour l'App Store
 
+Champ « Nouveautés de cette version », 4000 caractères maximum.
+
 **Français**
 
 ```
-Correction d'un problème d'enregistrement sur les grandes bibliothèques.
+Merci à celles et ceux qui ont signalé ce problème : cette mise à jour le corrige.
 
-• Les nouvelles fiches s'enregistrent de nouveau correctement, quel que soit
-  le nombre de livres.
-• Les couvertures sont optimisées automatiquement : votre bibliothèque occupe
-  jusqu'à 25 fois moins d'espace, sans perte visible de qualité.
-• L'optimisation de votre bibliothèque existante se fait toute seule au premier
-  lancement. Aucune fiche n'est modifiée.
-• L'application vous prévient désormais si un enregistrement échoue.
-• Interface plus fluide sur les bibliothèques de plusieurs centaines de livres.
+ENREGISTREMENT DES GRANDES BIBLIOTHÈQUES
+Au-delà de deux cents livres environ, les nouvelles fiches pouvaient rester affichées à l'écran sans être réellement enregistrées, puis disparaître au redémarrage de l'application. C'est corrigé. Vos fiches s'enregistrent de nouveau de façon fiable, quelle que soit la taille de votre bibliothèque.
+
+OPTIMISATION AUTOMATIQUE DES COUVERTURES
+Les couvertures sont désormais optimisées au moment de l'enregistrement : votre bibliothèque occupe jusqu'à 25 fois moins d'espace sur votre appareil, sans perte visible de qualité.
+
+Si vous avez déjà constitué une grande bibliothèque, l'optimisation se fait automatiquement au premier lancement de cette version. Vos livres, vos couvertures, vos contacts, vos prêts et votre historique sont conservés à l'identique : seul le poids des images change.
+
+ÉGALEMENT DANS CETTE VERSION
+• L'application vous prévient désormais si un enregistrement échoue, au lieu de le faire silencieusement.
+• Une fiche ajoutée juste avant de quitter l'application n'est plus perdue.
+• Navigation plus fluide dans les bibliothèques de plusieurs centaines de livres.
 ```
 
 **English**
 
 ```
-Fixes a saving issue affecting large libraries.
+Thank you to everyone who reported this issue — this update fixes it.
 
-• New book entries are saved reliably again, whatever the size of your library.
-• Book covers are now optimised automatically: your library takes up to 25x
-  less space, with no visible loss of quality.
-• Existing libraries are optimised automatically on first launch. No entry is
-  modified.
-• The app now warns you if a save fails.
+SAVING LARGE LIBRARIES
+Past roughly two hundred books, new entries could stay on screen without actually being saved, then disappear when the app was restarted. This is now fixed. Your entries save reliably again, whatever the size of your library.
+
+AUTOMATIC COVER OPTIMISATION
+Book covers are now optimised as they are saved: your library takes up to 25x less space on your device, with no visible loss of quality.
+
+If you already have a large library, the optimisation runs automatically the first time you open this version. Your books, covers, contacts, loans and history are kept exactly as they are — only the size of the images changes.
+
+ALSO IN THIS VERSION
+• The app now tells you if a save fails, instead of failing silently.
+• An entry added just before leaving the app is no longer lost.
 • Smoother browsing in libraries of several hundred books.
 ```
+
+Le « jusqu'à 25 fois » est volontairement prudent : la mesure était de 27,5×
+(635 Mo → 23 Mo pour 216 livres). Aucune durée n'est annoncée pour
+l'optimisation au premier lancement, qui dépend de l'appareil et du nombre
+de couvertures à traiter.

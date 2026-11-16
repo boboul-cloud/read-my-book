@@ -9,7 +9,7 @@ Ce document contient tous les textes nécessaires pour la soumission sur l'App S
 | Champ | Valeur |
 |-------|--------|
 | **Nom de l'app** | Read My Book |
-| **Sous-titre** | Gérez votre bibliothèque |
+| **Sous-titre** (30 car. max) | Gérez votre bibliothèque |
 | **Catégorie principale** | Utilitaires |
 | **Catégorie secondaire** | Livres |
 | **Âge** | 4+ |
@@ -19,7 +19,9 @@ Ce document contient tous les textes nécessaires pour la soumission sur l'App S
 
 ## Description (Français)
 
-### Version Courte (170 caractères max - Sous-titre)
+### Texte promotionnel (170 caractères max)
+
+À ne pas confondre avec le sous-titre, limité lui à 30 caractères.
 ```
 Gérez votre bibliothèque personnelle et suivez vos prêts de livres facilement.
 ```
@@ -92,7 +94,9 @@ Téléchargez Read My Book et reprenez le contrôle de votre bibliothèque !
 
 ## Description (English)
 
-### Short Version (170 characters max - Subtitle)
+### Promotional text (170 characters max)
+
+Not to be confused with the subtitle, which is limited to 30 characters.
 ```
 Manage your personal library and track your book loans easily.
 ```
