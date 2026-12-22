@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read my Book — votre bibliothèque et vos prêts de livres</title>
+<meta name="description" content="L'app iPhone et iPad pour cataloguer vos livres et savoir qui a quoi : prêts, emprunts, dates de retour, lieux de rangement, code-barres ISBN, export PDF. Gratuite, sans compte ni publicité.">
+<meta property="og:title" content="Read my Book">
+<meta property="og:description" content="Votre bibliothèque dans la poche, et plus jamais un livre prêté oublié.">
+<meta property="og:image" content="https://boboul-cloud.github.io/read-my-book/images/icone.png">
+<link rel="icon" href="images/icone.png">
+<link rel="apple-touch-icon" href="images/icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bandeau">
+  <div class="dedans">
+    <h1><img class="icone" src="images/icone.png" alt="" width="56" height="56">Read my Book</h1>
+    <p class="accroche">Votre bibliothèque dans la poche, et plus jamais un livre prêté oublié</p>
+    <nav>
+      <a href="index.html" aria-current="page">L'application</a>
+      <a href="assistance.html">Assistance</a>
+      <a href="confidentialite.html">Confidentialité</a>
+      <a href="conditions.html">Conditions</a>
+    </nav>
+  </div>
+</header>
+<main class="dedans">
+  <p class="chapeau">Read my Book tient le catalogue de vos livres et se souvient à votre place de qui a quoi : les livres
+  que vous prêtez, ceux qu'on vous prête, jusqu'à quand, et où chacun est rangé.</p>
+
+  <div class="actions">
+    <a class="btn" href="https://apps.apple.com/fr/app/read-my-book/id6758413324">Télécharger dans l'App Store</a>
+    <span class="infos">Gratuite · iPhone et iPad, iOS 15 ou plus récent · sans compte, sans publicité, sans achat intégré</span>
+  </div>
+
+  <div class="galerie">
+    <figure><img src="images/01-bibliotheque.jpg" alt="La bibliothèque : compteurs, filtres et liste des livres" width="507" height="1100" loading="lazy"><figcaption>La bibliothèque</figcaption></figure>
+    <figure><img src="images/02-livre.jpg" alt="La fiche d'un livre avec sa couverture et son résumé" width="507" height="1100" loading="lazy"><figcaption>Chaque livre</figcaption></figure>
+    <figure><img src="images/03-ajout.jpg" alt="Le formulaire d'ajout d'un livre" width="507" height="1100" loading="lazy"><figcaption>Ajouter un livre</figcaption></figure>
+    <figure><img src="images/04-pret.jpg" alt="Un nouveau prêt, avec la personne et la date de retour" width="507" height="1100" loading="lazy"><figcaption>Prêter</figcaption></figure>
+    <figure><img src="images/05-historique.jpg" alt="L'historique des prêts et des emprunts" width="507" height="1100" loading="lazy"><figcaption>L'historique</figcaption></figure>
+    <figure><img src="images/06-lieux.jpg" alt="Les emplacements où sont rangés les livres" width="507" height="1100" loading="lazy"><figcaption>Les lieux</figcaption></figure>
+  </div>
+
+  <h2>Votre bibliothèque</h2>
+  <ul>
+    <li>Pour chaque livre : titre, auteur, catégorie (roman, policier, BD, manga, jeunesse, cuisine…), état, résumé,
+    ISBN, année, nombre de pages et photo de la couverture.</li>
+    <li>Une recherche par titre ou par auteur, un tri (titre, auteur, date d'ajout, année) et un filtre : tous,
+    disponibles, prêtés, empruntés.</li>
+    <li>Chaque livre a son lieu de rangement : bibliothèque du salon, étagère de la chambre, bureau…</li>
+  </ul>
+
+  <h2>Remplir une fiche sans tout taper</h2>
+  <ul>
+    <li>Scannez le code-barres ISBN : titre, auteur et couverture se remplissent tout seuls quand le livre est connu
+    d'Open Library.</li>
+    <li>Ou cherchez par titre ou nom d'auteur, et choisissez le bon livre dans la liste.</li>
+    <li>Le résumé de la quatrième de couverture se scanne : le texte est reconnu sur l'appareil, sans réseau.</li>
+    <li>En option, «&nbsp;Photo IA&nbsp;» : photographiez la couverture et Google Gemini reconnaît le livre, avec votre propre clé
+    gratuite.</li>
+  </ul>
+
+  <h2>Prêts et emprunts</h2>
+  <ul>
+    <li>«&nbsp;Prêter ce livre&nbsp;» : à qui, depuis quand, et une date de retour si vous le souhaitez. Un retard s'affiche en
+    rouge.</li>
+    <li>«&nbsp;Emprunter&nbsp;» : le livre qu'on vous prête entre dans votre liste, avec son propriétaire et la date à laquelle
+    le rendre.</li>
+    <li>Au retour, vous notez l'état du livre et un commentaire. L'échange rejoint l'historique, qui se filtre et se
+    fouille par livre ou par personne.</li>
+    <li>Vos contacts : ajoutés à la main ou depuis le carnet d'adresses. Leur fiche montre les livres que vous leur
+    avez prêtés, ceux qu'ils vous ont prêtés et l'historique de vos échanges, avec un bouton pour les appeler, leur
+    envoyer un SMS ou un e-mail.</li>
+  </ul>
+
+  <h2>Exporter, sauvegarder</h2>
+  <ul>
+    <li>Un catalogue PDF avec les couvertures : toute la bibliothèque, ou seulement les livres disponibles, à envoyer à
+    vos proches.</li>
+    <li>Une sauvegarde complète en JSON, couvertures comprises, à ranger où vous voulez, pour la restaurer ou passer à
+    un nouvel appareil.</li>
+  </ul>
+
+  <p>Vos livres, vos contacts et vos prêts restent sur votre appareil : pas de compte, pas de serveur, aucune donnée
+  collectée. Robert Oulhen, éditeur individuel.</p>
+</main>
+<footer class="dedans">Read my Book — Robert Oulhen, éditeur individuel · <a href="mailto:bob.oulhen@gmail.com">bob.oulhen@gmail.com</a></footer>
+</body>
+</html>

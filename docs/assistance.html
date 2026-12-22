@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistance — Read my Book</title>
+<meta name="description" content="Aide de Read my Book : ajouter un livre, code-barres ISBN, prêts et emprunts, lieux de rangement, reconnaissance par photo, sauvegarde et changement d'appareil.">
+<link rel="icon" href="images/icone.png">
+<link rel="apple-touch-icon" href="images/icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bandeau">
+  <div class="dedans">
+    <h1><img class="icone" src="images/icone.png" alt="" width="56" height="56">Assistance</h1>
+    <p class="accroche">Read my Book</p>
+    <nav>
+      <a href="index.html">L'application</a>
+      <a href="assistance.html" aria-current="page">Assistance</a>
+      <a href="confidentialite.html">Confidentialité</a>
+      <a href="conditions.html">Conditions</a>
+    </nav>
+  </div>
+</header>
+<main class="dedans">
+  <div class="encadre">
+    <h3>Une question, un problème ?</h3>
+    <p>Écrivez à <a href="mailto:bob.oulhen@gmail.com">bob.oulhen@gmail.com</a> en précisant le modèle d'iPhone ou
+    d'iPad, la version d'iOS et ce que vous faisiez au moment du problème. Réponse sous quelques jours.</p>
+  </div>
+
+  <h2>Ajouter et ranger ses livres</h2>
+  <h3>Comment ajouter un livre ?</h3>
+  <p>Onglet Livres › «&nbsp;Ajouter un livre&nbsp;». Pour aller vite, touchez «&nbsp;Rechercher un livre&nbsp;» (par titre ou nom
+  d'auteur), ou l'icône de code-barres à côté du champ ISBN pour scanner celui du livre. Complétez ce qui manque, puis
+  «&nbsp;Enregistrer&nbsp;».</p>
+  <h3>Le code-barres ne donne rien</h3>
+  <p>Le livre n'est pas dans la base d'Open Library, ce qui arrive avec les livres anciens ou peu diffusés. L'ISBN est
+  gardé : complétez la fiche à la main, ou essayez «&nbsp;Rechercher un livre&nbsp;» avec le titre. La recherche demande une
+  connexion à internet.</p>
+  <h3>Comment ajouter le résumé sans le taper ?</h3>
+  <p>Dans la fiche du livre, «&nbsp;Scanner le résumé (OCR)&nbsp;» : photographiez la quatrième de couverture, ou choisissez une
+  photo. Le texte est reconnu sur l'appareil, même sans réseau ; relisez-le avant d'enregistrer.</p>
+  <h3>Comment ranger mes livres par lieu ?</h3>
+  <p>Onglet Lieux › bouton + : nommez l'emplacement («&nbsp;Bibliothèque salon&nbsp;», «&nbsp;Bureau&nbsp;»…). Ensuite, dans la fiche d'un
+  livre, touchez le crayon et choisissez son lieu de rangement. L'onglet Lieux montre les livres rangés à chaque
+  endroit.</p>
+  <h3>Comment modifier ou supprimer un livre ?</h3>
+  <p>Pour le modifier : ouvrez sa fiche et touchez le crayon en haut à droite. Pour le supprimer : dans la liste,
+  balayez-le vers la gauche.</p>
+
+  <h2>Prêter et emprunter</h2>
+  <h3>Comment prêter un livre ?</h3>
+  <p>Ouvrez sa fiche › «&nbsp;Prêter ce livre&nbsp;». Choisissez la personne (elle doit d'abord exister dans l'onglet
+  Contacts), un lieu si vous le souhaitez, et une date de retour, puis «&nbsp;Prêter&nbsp;». Si la date passe, le retour prévu
+  s'affiche en rouge dans la fiche du livre. L'application n'envoie pas de notification.</p>
+  <h3>On m'a rendu un livre</h3>
+  <p>Fiche du livre › «&nbsp;Marquer comme rendu&nbsp;». Vous pouvez noter son nouvel état et ajouter un commentaire, puis
+  «&nbsp;Confirmer le retour&nbsp;». Le prêt rejoint l'historique.</p>
+  <h3>On me prête un livre</h3>
+  <p>Onglet Livres › «&nbsp;Emprunter&nbsp;» : renseignez le livre, choisissez «&nbsp;Emprunté à qui ?&nbsp;» et, si vous voulez, la date
+  à laquelle le rendre, puis «&nbsp;Emprunter&nbsp;».</p>
+  <h3>J'ai rendu un livre emprunté</h3>
+  <p>Fiche du livre › «&nbsp;Rendre ce livre&nbsp;» › «&nbsp;Confirmer le retour&nbsp;». Comme il n'est pas à vous, il quitte votre
+  bibliothèque ; il reste dans l'historique, avec ses dates.</p>
+  <h3>Comment ajouter une personne ?</h3>
+  <p>Onglet Contacts › bouton + : saisissez son nom, ou «&nbsp;Importer depuis les contacts&nbsp;» pour reprendre son nom, son
+  téléphone et son e-mail depuis le carnet d'adresses de l'appareil.</p>
+
+  <h2>Reconnaissance par photo (Gemini)</h2>
+  <h3>Comment l'activer ?</h3>
+  <p>C'est une option. Créez une clé gratuite sur <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a>
+  (avec un compte Google). Dans l'app, touchez la roue dentée en haut de l'onglet Livres, collez la clé, «&nbsp;Sauvegarder
+  la clé&nbsp;», puis «&nbsp;Tester la connexion&nbsp;». Ensuite, dans «&nbsp;Rechercher un livre&nbsp;», l'onglet «&nbsp;Photo IA&nbsp;» reconnaît un
+  livre à partir d'une photo de sa couverture.</p>
+  <h3>La reconnaissance ne marche pas</h3>
+  <p>Vérifiez la connexion à internet et la clé («&nbsp;Tester la connexion&nbsp;»), et prenez une photo nette de la couverture,
+  bien cadrée. Si le quota gratuit de Google est atteint, réessayez plus tard. Vous pouvez toujours passer par le
+  code-barres ou la recherche par titre.</p>
+  <h3>Comment retirer ma clé ?</h3>
+  <p>Roue dentée › Données › «&nbsp;Supprimer la clé API&nbsp;».</p>
+
+  <h2>Sauvegarde et changement d'appareil</h2>
+  <h3>Où sont mes données ?</h3>
+  <p>Sur votre appareil seulement, dans l'application. Elles sont comprises dans la sauvegarde iCloud ou ordinateur de
+  l'appareil si elle est activée. Supprimer l'application les efface : faites une sauvegarde avant.</p>
+  <h3>Comment sauvegarder ma bibliothèque ?</h3>
+  <p>Roue dentée › «&nbsp;Exporter en JSON&nbsp;», puis enregistrez le fichier dans Fichiers ou iCloud Drive, ou envoyez-le
+  vous. Il contient tout : livres, couvertures, contacts, lieux, prêts et historique.</p>
+  <h3>Comment restaurer, ou passer à un nouvel iPhone ou iPad ?</h3>
+  <p>Sur le nouvel appareil : roue dentée › «&nbsp;Importer depuis JSON&nbsp;» et choisissez le fichier. «&nbsp;Fusionner&nbsp;» ajoute ce
+  qui manque à votre bibliothèque ; «&nbsp;Remplacer tout&nbsp;» la remplace par celle du fichier.</p>
+  <h3>Ma bibliothèque se synchronise-t-elle entre mon iPhone et mon iPad ?</h3>
+  <p>Non : chaque appareil a sa propre bibliothèque. Pour passer de l'un à l'autre, exportez en JSON sur le premier et
+  importez sur le second.</p>
+  <h3>Des livres ajoutés ont disparu au redémarrage</h3>
+  <p>Avec plus de deux cents livres environ, les versions antérieures à la 1.1.1 pouvaient ne pas enregistrer les
+  nouvelles fiches. C'est corrigé : mettez l'application à jour depuis l'App Store. Si l'enregistrement échoue
+  encore, l'application vous prévient désormais.</p>
+  <h3>Comment envoyer la liste de mes livres ?</h3>
+  <p>Roue dentée › «&nbsp;Exporter en PDF&nbsp;» pour toute la bibliothèque, ou «&nbsp;Partager livres disponibles&nbsp;» pour ceux qui
+  ne sont ni prêtés ni empruntés. Le PDF reprend les couvertures.</p>
+</main>
+<footer class="dedans">Read my Book — Robert Oulhen, éditeur individuel · <a href="mailto:bob.oulhen@gmail.com">bob.oulhen@gmail.com</a></footer>
+</body>
+</html>
