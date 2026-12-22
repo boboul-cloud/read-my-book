@@ -1,223 +1,143 @@
-# Politique de Confidentialité - Read My Book
+# Politique de confidentialité — Read my Book
 
-**Dernière mise à jour : 28 janvier 2026**
+**Dernière mise à jour : 22 décembre 2026 · version 1.1.1 de l'application**
 
-## Introduction
+Version en ligne : https://boboul-cloud.github.io/read-my-book/confidentialite.html
 
-Bienvenue dans Read My Book (« l'Application »). Nous respectons votre vie privée et nous engageons à protéger vos données personnelles. Cette politique de confidentialité vous informe sur la manière dont nous traitons vos données lorsque vous utilisez notre application.
+## En une phrase
 
-## Éditeur de l'Application
+**Read my Book ne collecte aucune donnée et n'a aucun serveur.** Il n'y a ni compte, ni publicité, ni mesure d'audience, ni kit de développement tiers. Vos livres, vos contacts et vos prêts restent sur votre appareil.
 
-**Read My Book**  
-Développé par Robert Oulhen  
-Contact : bob.oulhen@gmail.com
+## Qui édite l'application
 
----
-
-## 1. Données Collectées
-
-### 1.1 Données stockées localement sur votre appareil
-
-Read My Book stocke **uniquement sur votre appareil** les informations suivantes :
-
-- **Informations sur vos livres** : titre, auteur, résumé, ISBN, année de publication, nombre de pages, catégorie, état, photos de couverture
-- **Informations sur vos contacts** : nom, téléphone (optionnel), email (optionnel), notes (optionnel)
-- **Informations sur vos emplacements** : nom du lieu, description
-- **Historique des prêts et emprunts** : dates, commentaires, état des livres
-
-### 1.2 Données transmises à des services tiers
-
-**API Google Gemini (optionnel)** :
-- Si vous utilisez la fonction de reconnaissance de couverture, les images de couverture sont envoyées à l'API Google Gemini pour analyse
-- Cette fonctionnalité est optionnelle et nécessite que vous configuriez votre propre clé API
-- Consultez la politique de confidentialité de Google : https://policies.google.com/privacy
+Read my Book est éditée par **Robert Oulhen**, éditeur individuel. Contact : bob.oulhen@gmail.com
 
 ---
 
-## 2. Utilisation des Données
+## 1. Ce qui est enregistré sur votre appareil
 
-Vos données sont utilisées exclusivement pour :
+Tout reste dans l'espace privé de l'application. Nous n'y avons pas accès.
 
-- Gérer votre bibliothèque personnelle de livres
-- Suivre vos prêts et emprunts
-- Vous rappeler les livres prêtés ou empruntés
-- Exporter votre bibliothèque (PDF, JSON) à votre demande
+| Ce qui est gardé | Pourquoi |
+|---|---|
+| Vos livres : titre, auteur, catégorie, état, résumé, ISBN, année, nombre de pages, photo de couverture, lieu de rangement | Votre bibliothèque |
+| Les personnes que vous ajoutez : nom, et si vous les donnez téléphone, e-mail et notes | Savoir à qui vous prêtez et qui vous prête |
+| Vos lieux de rangement | Retrouver où chaque livre est rangé |
+| Les prêts et emprunts : dates, retour prévu, commentaires, état au retour | Le suivi des prêts et l'historique |
+| Votre clé Gemini, si vous en saisissez une | La reconnaissance par photo (option) |
 
----
+Ces données font partie de la sauvegarde iCloud ou ordinateur de votre appareil si vous l'avez activée ; elles relèvent alors de votre compte Apple. Elles disparaissent si vous supprimez l'application.
 
-## 3. Stockage et Sécurité
+## 2. Les services en ligne que l'application interroge
 
-### 3.1 Stockage local
+Seulement quand vous vous servez de la fonction concernée.
 
-- Toutes vos données sont stockées **localement** sur votre appareil iOS
-- Les données sont sauvegardées dans le dossier Documents de l'application
-- Aucune donnée n'est stockée sur nos serveurs
-- Vos données peuvent être sauvegardées via iCloud si vous avez activé la sauvegarde iCloud pour cette application
+| Service | Quand | Ce qui est envoyé |
+|---|---|---|
+| Open Library (Internet Archive) | Scan du code-barres, « Rechercher un livre » | Le numéro ISBN scanné ou saisi, ou les mots que vous tapez (titre, auteur). La couverture trouvée est ensuite téléchargée depuis Open Library. Selon les conditions d'Internet Archive : https://archive.org/about/terms |
+| Google Gemini | Seulement si vous avez saisi votre propre clé, quand vous utilisez « Photo IA » ou « Tester la connexion » | Pour « Photo IA » : la photo de couverture que vous prenez ou choisissez, avec une consigne demandant d'identifier le livre. Pour « Tester la connexion » : un court message d'essai, sans photo. Votre clé accompagne chaque envoi. Selon les conditions de l'API Gemini (https://ai.google.dev/gemini-api/terms) et la politique de Google (https://policies.google.com/privacy) |
 
-### 3.2 Sécurité
+Avec une clé gratuite, les conditions de Google lui permettent d'utiliser ce qui lui est envoyé pour améliorer ses services : n'y photographiez que des couvertures de livres. Comme toute connexion, ces services voient l'adresse IP de l'appareil. Aucune de ces requêtes ne contient vos contacts, vos prêts ou le reste de votre bibliothèque, et aucune ne passe par nous.
 
-- Vos données bénéficient de la protection native d'iOS
-- La clé API Gemini (si configurée) est stockée dans UserDefaults de manière sécurisée
-- Nous ne collectons pas et n'avons pas accès à vos données
+## 3. Appareil photo et photos
 
----
+L'appareil photo sert à photographier une couverture, à scanner un code-barres et à scanner le résumé d'un livre. La photothèque sert à choisir une photo pour les mêmes usages. Seules les photos que vous choisissez sont utilisées ; les couvertures sont gardées dans l'application.
 
-## 4. Partage des Données
+La lecture du code-barres et la reconnaissance du texte du résumé se font sur l'appareil : rien n'est envoyé.
 
-**Nous ne partageons, vendons ou transférons aucune de vos données à des tiers.**
+## 4. Les contacts
 
-Les seuls cas où vos données quittent votre appareil :
+« Importer depuis les contacts » ouvre le carnet d'adresses d'iOS. Seule la personne que vous choisissez est copiée dans l'application (nom, premier numéro de téléphone, première adresse e-mail) ; l'application ne lit pas le reste de votre carnet. Les boutons Appeler, SMS et Email ouvrent Téléphone, Messages ou Mail : c'est vous qui appelez ou envoyez.
 
-1. **Export volontaire** : Lorsque vous exportez votre bibliothèque en PDF ou JSON
-2. **Reconnaissance de couverture** : Si vous utilisez cette fonctionnalité optionnelle, l'image est envoyée à Google Gemini
-3. **Sauvegarde iCloud** : Si activée dans vos paramètres iOS
+## 5. Ce que vous exportez
 
----
+Un catalogue PDF ou une sauvegarde JSON n'est créé que lorsque vous le demandez, et part là où vous le choisissez par la feuille de partage. La sauvegarde JSON contient toute votre bibliothèque, contacts compris : rangez-la en lieu sûr.
 
-## 5. Vos Droits
+## 6. Le site
 
-Vous avez le contrôle total sur vos données :
+Le site de l'application n'utilise ni cookie ni mesure d'audience. Il est hébergé par GitHub Pages, qui peut conserver des journaux techniques (dont l'adresse IP) pour sa sécurité, selon sa propre politique : https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement
 
-- **Accès** : Toutes vos données sont accessibles directement dans l'application
-- **Modification** : Vous pouvez modifier toutes vos données à tout moment
-- **Suppression** : Vous pouvez supprimer n'importe quelle donnée ou désinstaller l'application pour effacer toutes les données
-- **Export** : Vous pouvez exporter vos données en JSON ou PDF à tout moment
+## 7. Vos droits
 
----
+Tout ce que l'application garde est visible et modifiable dans l'application, et s'efface depuis elle (un livre, une personne, un lieu, une entrée de l'historique, la clé Gemini) ou en supprimant l'application. Nous ne détenons aucune donnée vous concernant.
 
-## 6. Données des Enfants
+## 8. Les enfants
 
-Read My Book ne collecte pas sciemment de données personnelles d'enfants de moins de 13 ans. L'application est conçue pour un usage familial et ne nécessite pas de compte utilisateur.
+L'application ne recueille aucune information, sur personne.
 
----
+## 9. Une question ?
 
-## 7. Modifications de cette Politique
-
-Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. La date de « Dernière mise à jour » en haut de cette politique sera modifiée en conséquence.
+Écrivez à bob.oulhen@gmail.com. Toute évolution de cette politique sera publiée ici, avec sa date.
 
 ---
 
-## 8. Contact
+# Privacy Policy — Read my Book (English)
 
-Pour toute question concernant cette politique de confidentialité, veuillez nous contacter à :
+**Last updated: December 22, 2026 · app version 1.1.1**
 
-📧 **Email** : bob.oulhen@gmail.com
+The app's interface is in French; button names are quoted in French below, with their meaning in brackets.
 
----
+## In one sentence
 
-## 9. Consentement
-
-En utilisant Read My Book, vous consentez à cette politique de confidentialité.
-
----
-
-# Privacy Policy - Read My Book (English)
-
-**Last Updated: January 28, 2026**
-
-## Introduction
-
-Welcome to Read My Book (the "App"). We respect your privacy and are committed to protecting your personal data. This privacy policy informs you about how we handle your data when you use our application.
+**Read my Book collects no data and has no server.** There is no account, no advertising, no analytics and no third-party SDK. Your books, contacts and loans stay on your device.
 
 ## Publisher
 
-**Read My Book**  
-Developed by Robert Oulhen  
-Contact: bob.oulhen@gmail.com
+Read my Book is published by **Robert Oulhen**, independent developer. Contact: bob.oulhen@gmail.com
 
 ---
 
-## 1. Data Collected
+## 1. What is stored on your device
 
-### 1.1 Data stored locally on your device
+Everything stays in the app's private storage. We have no access to it.
 
-Read My Book stores **only on your device** the following information:
+| What is kept | Why |
+|---|---|
+| Your books: title, author, category, condition, summary, ISBN, year, number of pages, cover photo, storage place | Your library |
+| The people you add: name, and if you provide them, phone, email and notes | Knowing who you lend to and who lends to you |
+| Your storage places | Finding where each book is kept |
+| Loans and borrowings: dates, expected return, comments, condition on return | Loan tracking and history |
+| Your Gemini key, if you enter one | Photo recognition (optional) |
 
-- **Book information**: title, author, summary, ISBN, publication year, number of pages, category, condition, cover photos
-- **Contact information**: name, phone (optional), email (optional), notes (optional)
-- **Location information**: place name, description
-- **Loan and borrowing history**: dates, comments, book condition
+This data is part of your device's iCloud or computer backup if you have turned it on; it is then governed by your Apple account. It is deleted if you delete the app.
 
-### 1.2 Data transmitted to third-party services
+## 2. Online services the app contacts
 
-**Google Gemini API (optional)**:
-- If you use the cover recognition feature, cover images are sent to the Google Gemini API for analysis
-- This feature is optional and requires you to configure your own API key
-- See Google's privacy policy: https://policies.google.com/privacy
+Only when you use the feature concerned.
 
----
+| Service | When | What is sent |
+|---|---|---|
+| Open Library (Internet Archive) | Barcode scan, "Rechercher un livre" [search for a book] | The ISBN scanned or typed, or the words you type (title, author). The cover found is then downloaded from Open Library. Under the Internet Archive terms: https://archive.org/about/terms |
+| Google Gemini | Only if you have entered your own key, when you use "Photo IA" [photo recognition] or "Tester la connexion" [test connection] | For "Photo IA": the cover photo you take or choose, with an instruction asking to identify the book. For "Tester la connexion": a short test message, without a photo. Your key is sent with each request. Under the Gemini API terms (https://ai.google.dev/gemini-api/terms) and Google's privacy policy (https://policies.google.com/privacy) |
 
-## 2. Use of Data
+With a free key, Google's terms allow it to use what is sent to improve its services: only photograph book covers. Like any connection, these services see the device's IP address. None of these requests contains your contacts, your loans or the rest of your library, and none goes through us.
 
-Your data is used exclusively to:
+## 3. Camera and photos
 
-- Manage your personal book library
-- Track your loans and borrowings
-- Remind you of books lent or borrowed
-- Export your library (PDF, JSON) at your request
+The camera is used to photograph a cover, scan a barcode and scan a book's summary. The photo library is used to pick a photo for the same purposes. Only the photos you choose are used; covers are kept in the app.
 
----
+Barcode reading and summary text recognition happen on the device: nothing is sent.
 
-## 3. Storage and Security
+## 4. Contacts
 
-### 3.1 Local storage
+"Importer depuis les contacts" [import from contacts] opens the iOS contact picker. Only the person you pick is copied into the app (name, first phone number, first email address); the app does not read the rest of your address book. The "Appeler", "SMS" and "Email" buttons open Phone, Messages or Mail: you are the one who calls or sends.
 
-- All your data is stored **locally** on your iOS device
-- Data is saved in the app's Documents folder
-- No data is stored on our servers
-- Your data may be backed up via iCloud if you have enabled iCloud backup for this app
+## 5. What you export
 
-### 3.2 Security
+A PDF catalog or a JSON backup is created only when you ask for it, and goes where you choose through the share sheet. The JSON backup contains your whole library, contacts included: keep it somewhere safe.
 
-- Your data benefits from native iOS protection
-- The Gemini API key (if configured) is stored securely in UserDefaults
-- We do not collect and do not have access to your data
+## 6. The website
 
----
+The app's website uses no cookies and no analytics. It is hosted by GitHub Pages, which may keep technical logs (including the IP address) for security purposes, under its own policy: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 
-## 4. Data Sharing
+## 7. Your rights
 
-**We do not share, sell, or transfer any of your data to third parties.**
+Everything the app keeps can be viewed and edited in the app, and deleted from it (a book, a person, a place, a history entry, the Gemini key) or by deleting the app. We hold no data about you.
 
-The only cases where your data leaves your device:
+## 8. Children
 
-1. **Voluntary export**: When you export your library as PDF or JSON
-2. **Cover recognition**: If you use this optional feature, the image is sent to Google Gemini
-3. **iCloud backup**: If enabled in your iOS settings
+The app collects no information about anyone.
 
----
+## 9. Questions?
 
-## 5. Your Rights
-
-You have full control over your data:
-
-- **Access**: All your data is directly accessible in the app
-- **Modification**: You can modify all your data at any time
-- **Deletion**: You can delete any data or uninstall the app to erase all data
-- **Export**: You can export your data as JSON or PDF at any time
-
----
-
-## 6. Children's Data
-
-Read My Book does not knowingly collect personal data from children under 13 years of age. The app is designed for family use and does not require a user account.
-
----
-
-## 7. Changes to This Policy
-
-We may update this privacy policy from time to time. The "Last Updated" date at the top of this policy will be changed accordingly.
-
----
-
-## 8. Contact
-
-For any questions regarding this privacy policy, please contact us at:
-
-📧 **Email**: bob.oulhen@gmail.com
-
----
-
-## 9. Consent
-
-By using Read My Book, you consent to this privacy policy.
+Write to bob.oulhen@gmail.com. Any change to this policy will be published here, with its date.
