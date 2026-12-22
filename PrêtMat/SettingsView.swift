@@ -477,13 +477,19 @@ private struct StatRow: View {
 // MARK: - About Section
 private struct AboutSection: View {
     @ObservedObject var store: AppDataStore
-    
+
+    /// La version publiée (MARKETING_VERSION du projet), lue dans l'app
+    /// plutôt qu'écrite en dur : elle suit d'elle-même chaque mise à jour.
+    private var appVersion: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "—"
+    }
+
     var body: some View {
         Section("À propos") {
             HStack {
                 Text("Version")
                 Spacer()
-                Text("1.0.0")
+                Text(appVersion)
                     .foregroundColor(.secondary)
             }
             
